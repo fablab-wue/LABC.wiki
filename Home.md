@@ -40,9 +40,11 @@ Additional linear regulators provides ±10 volts for coefficients source and int
 
 ### Double-Middle-Rails
 
-The middle-rails of the breadboard provides the ±15 volts for the operation-modules. All modules have 4 pins (pin-header) on the side to get the +15, -15 and 2x ground without additional wiring.
+The middle-rails of the breadboard provides the ±15 volts for the operation-modules. All modules have 4 pins (pin-header) on the side to get the +15, -15 and 1x ground and SIC signal
 
-(or 1x ground and SIC ???)
+### Side-Rails
+
+The rails on upper and lower side of the breadboard provides regulated ±10 volts for ±1 reference (coefficients source and integrator start condition).
 
 ---
 
@@ -71,28 +73,9 @@ TODO
 
 ![X](image/designstudy3.jpeg)
 
-TODO
-
-- DAC
-- ADC
-- Arbitrary function generator
-- Saw-tooth-generator
-- Control signals:
-  - Repetitive calculation
-  - (halt)
-  - triggers
-- hybrid
-- maybe functions over ADC table DAC
-
-#### Components
-| Component | Description |
-| - | - |
-| DC/DC-converter | 3W-module for 5V -> ±18V
-| Linear regulators | for ±15V
-| TL071 | OpAmp
-| R | 0.1% for adding, feedback
-| C | for power filtering
-| PRi Pico | Micro controller for ADC, DAC, timing-generator, ...
+| Mod | Description |
+|-|-|
+| [CTRL](module/CTRL) | Control Module
 
 ---
 
@@ -112,7 +95,7 @@ maybe overshot Duo-LED in each module...
 | [ADD](module/ADD) | Adder/Summer
 | [INT](module/INT) | Integrator
 | [MUL](module/MUL) | Multiplier
-| [DIV](module/DIV) | Divider
+| [DIV](module/DIV) | Divider  (Future Option)
 | [CMP](module/CMP) | Comperator
 | [ABS](module/ABS) | Absolute/Rectifier
 | [BUF](module/BUF) | Buffer/Inverter
@@ -129,10 +112,11 @@ Passive means not calculating function but helpful to support the program.
 | [BNC](module/BNC) | BNC-adapter
 | [OVR](module/OVR) | Overshot display
 | [R5, R10](module/Rxx) | Coefficients
+| [SWx](module/SWx) | Switches
 
 ---
 
-### Other Coefficients
+### Variable Coefficients
 
 For a analog program many coefficients are needed. Some are constant, some need only a precision of ±5%, other need a very high precision.
 Using 10-turn-potentiometers for all coefficients is an overkill in cost and space.
@@ -160,32 +144,3 @@ The user can use normal wired resistors (THD) to build any constant divider. The
 measurement mode with display (like THAT) ...
 
 TODO
-
----
-
-## Project Design Concept/Rules
-
-- The project is open source under GPL3 license.
-- If possible all development tools should be done in open source
-- PCB layout is designed in KiCad.
-- PCBs should be solderable by hand
-- All design files are published on GitHub.
-- All documentation files are published on GitHub-wiki.
-- Additional developers and push-requests are welcome.
-
----
-
-## Links
-
-Program Examples / Application Notes:
-
-- https://analogparadigm.com/documentation.html
-
-Other Analog Computers Projects:
-
-- https://analogparadigm.com
-- https://the-analog-thing.org/
-
-Books
-
-- https://www.amazon.de/dp/3110787598/
