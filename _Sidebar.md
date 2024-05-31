@@ -4,22 +4,22 @@
 # Compute Modules
 |Mod|Description|
 |-|-|
-| [ADD](/module/ADD) | Adder/Summer
-| [INT](/module/INT) | Integrator
-| [MUL](/module/MUL) | Multiplier
-| [DIV](/module/DIV) | Divider
-| [CMP](/module/CMP) | Comperator
-| [ABS](/module/ABS) | Absolute/Rectifier
-| [BUF](/module/BUF) | Buffer/Inverter
+| [ADD](ADD) | Adder/Summer
+| [INT](INT) | Integrator
+| [MUL](MUL) | Multiplier
+| [DIV](DIV) | Divider
+| [CMP](CMP) | Comperator
+| [ABS](ABS) | Absolute/Rectifier
+| [BUF](BUF) | Buffer/Inverter
 
 # Passive Modules
 | Mod | Description |
 |-|-|
-| [TRS](/module/TRS) | TRS-adapter
-| [BNC](/module/BNC) | BNC-adapter
-| [OVR](/module/OVR) | Overshot display
-| [R5, R10](/module/Rxx) | Coefficients
-| [SWx](/module/SWx) | Switches
+| [TRS](TRS) | TRS-adapter
+| [BNC](BNC) | BNC-adapter
+| [OVR](OVR) | Overshot display
+| [R5, R10](Rxx) | Coefficients
+| [SWx](SWx) | Switches
 
 ---
 
