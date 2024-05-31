@@ -2,7 +2,7 @@
 
 > UNDER CONSTRUCTION
 
-![X](image/designstudy1.jpeg)
+[[/image/designstudy1.jpeg]]
 
 ## Low-cost - Anolog - Breadboard - Computer (LABC)
 
@@ -71,7 +71,7 @@ TODO
 
 ### Control Module
 
-![X](image/designstudy3.jpeg)
+[[/image/designstudy3.jpeg]]
 
 | Mod | Description |
 |-|-|
@@ -81,8 +81,8 @@ TODO
 
 ### Compute Modules
 
-![X](image/designstudy2.jpeg)
-![X](image/LABC_Meas.svg)
+[[/image/designstudy2.jpeg]]
+[[/image/LABC_Meas.svg]]
 
 TODO
 
