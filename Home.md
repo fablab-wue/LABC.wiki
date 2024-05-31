@@ -16,6 +16,8 @@ By positioning the compute modules in __data flow order__ (__graphic layout__) i
 
 The __control module__ provides all necessary voltages and hosts a Raspberry Pi Pico (W) for control, ADC and DAC. An USB-connection can provide a connected PC with measured data. This builds the bridge to simple hybrid computing.
 
+---
+
 ## Breadboards
 
 Most standard breadboards come with two power-rails - one on top, one on bottom. This boards have clips to connect them together. For this project two (or more) standard breadboards are clipped together to get two power-rails (4 lines) in direct neighborhood. This rails supply the compute modules with +15 volt, -15 volt and a set-input for initial condition (SIC).
@@ -23,6 +25,8 @@ Most standard breadboards come with two power-rails - one on top, one on bottom.
 > Note: Ready mounted breadboards on a base sheet/plate often have no two middle-rails and can not be used for this project.
 
 > Note: The standard breadboards are based on a 2.54 mm grid but the power-rails are displaced by 1/2 grid horizontally and 1/4 grid vertically.
+
+---
 
 ## Power Concept
 
@@ -40,6 +44,8 @@ The middle-rails of the breadboard provides the ±15 volts for the operation-mod
 
 (or 1x ground and SIC ???)
 
+---
+
 ## Operations
 
 The OpAmps are connected to ±15 volts (with ground) from the power supply (control module).
@@ -48,6 +54,8 @@ The operation voltage is ±10 volts which represents ±1 in equation. This volta
 All operations are normalized to ±10 volts. E.g. the multiplier get ±10 volts as input and the result is also ±10 volts -> out = (a * b) / 10
 
 All active Modules (adder, integrator, ...) provides an 'normal' output and an inverted output. So additional adder-modules as inverter can be saved/spared.
+
+---
 
 ## Modules and Adapters
 
@@ -65,25 +73,30 @@ TODO
 
 TODO
 
-DAC
-ADC
-Arbitrary function generator
-Saw-tooth-generator
-Control signals:
-  Repetitive calculation
-  (halt)
-  triggers
-hybrid
-maybe functions over ADC table DAC
+- DAC
+- ADC
+- Arbitrary function generator
+- Saw-tooth-generator
+- Control signals:
+  - Repetitive calculation
+  - (halt)
+  - triggers
+- hybrid
+- maybe functions over ADC table DAC
 
 #### Components
-DC/DC-converter (5V -> ±18V)
-Linear regulators (±15)
-TL071
-R 0.1%
-PRi Pico (ADC, DAC, timing-generator, ...)
+| Component | Description |
+| - | - |
+| DC/DC-converter | 3W-module for 5V -> ±18V
+| Linear regulators | for ±15V
+| TL071 | OpAmp
+| R | 0.1% for adding, feedback
+| C | for power filtering
+| PRi Pico | Micro controller for ADC, DAC, timing-generator, ...
 
-### Calculation Modules
+---
+
+### Compute Modules
 
 ![X](image/designstudy2.jpeg)
 ![X](image/LABC_Meas.svg)
@@ -94,206 +107,15 @@ maybe overshot Duo-LED in each module...
 
 > Note: Not all listed modules have to be implemented in 1st version
 
----
-
-#### Adder/Summer-Module
-
-| Pin | Description |
-| - | - |
-| A | Add x1
-| B | Add x1
-| C | Add x1
-| D | Add x10
-| E | Sub x1 (or Add x10 ???)
-| | |
-| G | GND
-| nc | nc (or SJ)
-| nc
-| nY | Normal Out x1
-| iY | Inverted Out x1
-
-##### Components
-| Component | Description |
-| - | - |
-| TL071 | OpAmp
-| R | 0.1% for adding, feedback
-| C | for power flltering
-| LED | 3mm red for overshot
-
----
-
-#### Integrator-Module
-
-| Pin | Description |
-| - | - |
-| A | In x1
-| B | In x1
-| C | In x10
-| IC | Initial Condition In
-| | |
-| G | GND
-| SIC | Set Initial Condition
-| nY | Normal Out x1
-| iY | Inverted Out x1
-
-With a jumper/switch the user can select the integrating capacitor.
-
-##### Components
-##### Components
-| Component | Description |
-| - | - |
-| TL071 | OpAmp
-| R | 0.1% for adding, feedback
-| C | for power flltering
-| LED | 3mm red for overshot
-
----
-
-#### Multiplier-Module
-
-| Pin | Description |
-| - | - |
-| A | In x1
-| B | In x1
-| nc
-| | |
-| G | GND
-| nY | Normal Out x1
-| iY | Inverted Out x1
-
-The result is normalized to ±10 volts:
-```
-Y = (A * B) / 10
-```
-
-##### Components
-| Component | Description |
-| - | - |
-| AD633 | Multiplier (>10€)
-| TL071 | OpAmp
-| R | 0.1% for feedback
-| C | for power flltering
-| LED | 3mm red for overshot
-
----
-
-#### Divider-Module ???
-
-??? TODO
-
-| Pin | Description |
-| - | - |
-| A | In x1
-| B | In x1
-| nc
-| | |
-| G | GND
-| nY | Normal Out x1
-| iY | Inverted Out x1
-
-The result is normalized to ±10 volts:
-```
-Y = (A / B) * 10
-```
-
-##### Components
-| Component | Description |
-| - | - |
-| Mul-IC | ???
-| TL071 | OpAmp
-| R | 0.1% for adding, feedback
-| C | for power flltering
-| LED | 3mm red for overshot
-
-
----
-
-#### Comparator/Switch-Module
-
-| Pin | Description |
-| - | - |
-| A | Switched In x1 for C < D (or D < 0 ???)
-| B | Switched In x1 for C > D (or D > 0 ???)
-| C | Comparator In ??? (or nc ???)
-| D | Comparator In ??? 
-| | |
-| G | GND
-| nc
-| nY | Normal Out x1
-| iY | Inverted Out x1
-
-##### Components
-| Component | Description |
-| - | - |
-| LM338 | Comperator
-| TL071 | OpAmp
-| R | 0.1% for adding, feedback
-| C | for power flltering
-| LED | 3mm red for overshot
-
----
-
-#### Buffer/Inverter-Module
-
-| Pin | Description |
-| - | - |
-| A | In x1
-| G | GND
-| | |
-| nY | Normal Out x1
-| iY | Inverted Out x1
-
-or
-
-| Pin | Description |
-| - | - |
-| A | In x1
-| B | In x1 (or x10 ???)
-| | |
-| nY | Normal Out x1
-| iY | Inverted Out x1
-
-or
-
-| Pin | Description |
-| - | - |
-| A1 | In x1
-| A2 | In x1
-| A3 | In x1
-| A4 | In x1
-| | |
-| nY1 | Normal Out x1
-| nY2 | Normal Out x1
-| nY3 | Normal Out x1
-| nY4 | Normal Out x1
-
-###### Components
-| Component | Description |
-| - | - |
-| TL071 | OpAmp
-| R | 0.1% for adding, feedback
-| C | for power flltering
-| LED | 3mm red for overshot
-
----
-
-#### Absolute/Rectifier-Module
-
-| Pin | Description |
-| - | - |
-| A | In x1
-| G | GND
-| | |
-| nY | Normal Out x1
-| iY | Inverted Out x1
-
-##### Components
-| Component | Description |
-| - | - |
-| TL071 | OpAmp
-| R | 0.1% for adding, feedback
-| C | for power flltering
-| LED | 3mm red for overshot
+| Mod | Description |
+|-|-|
+| [ADD](module/ADD) | Adder/Summer
+| [INT](module/INT) | Integrator
+| [MUL](module/MUL) | Multiplier
+| [DIV](module/DIV) | Divider
+| [CMP](module/CMP) | Comperator
+| [ABS](module/ABS) | Absolute/Rectifier
+| [BUF](module/BUF) | Buffer/Inverter
 
 ---
 
@@ -301,43 +123,16 @@ or
 
 Passive means not calculating function but helpful to support the program.
 
-#### Overshot-LED
-
-May be part of each active module
-
-| Pin | Description |
-| - | - |
-| LED | In
-| nc
-| nc
-| G | GND
-
-Duo-LED with 2 anti-serial Zener-diodes and a resistor to begin lighting at about >(+10) volts and <(-10) volts.
-
-#### Audio-Jack Adapter (TRS)
-
-TRS Mic
-TRS Speaker
-with amplifier...
-
-TODO
-
-##### Components
-| Component | Description |
-| - | - |
-| TRS-connector | 
-
-
-#### Oscilloscope Adapter
-
-Cable to BNC
-Maybe with driver for 50Ohm adaption
-
-TODO
+| Mod | Description |
+|-|-|
+| [TRS](module/TRS) | TRS-adapter
+| [BNC](module/BNC) | BNC-adapter
+| [OVR](module/OVR) | Overshot display
+| [R5, R10](module/Rxx) | Coefficients
 
 ---
 
-### Coefficients
+### Other Coefficients
 
 For a analog program many coefficients are needed. Some are constant, some need only a precision of ±5%, other need a very high precision.
 Using 10-turn-potentiometers for all coefficients is an overkill in cost and space.
@@ -354,27 +149,6 @@ The advantage is, that the poti can be placed at any position on the breadboard 
 
 If the poti has a thread, a scale panel can be added to get a rough feeling of the coefficient.
 
-#### Constant R-Cascade-Module 5 / 10
-
-Two tiny PCB with 5 / 10 resistors of same value to divide the input in 20% / 10% steps. 
-
-| Pin | Description |
-| - | - |
-| G | GND
-| 2 | 20% of A
-| 4 | 40% of A
-| 6 | 60% of A
-| 8 | 80% of A
-| A | In
-
-##### Components
-| Component | Description |
-| - | - |
-| R | 0.1% or r-arrays or selected from same lot
-
-Same error as potis...
-
-With their small footprint the constant coefficient-modules can reduce setup and programming time if a rasterized coefficient is applicable.
 
 #### Simple Resistors
 
@@ -387,7 +161,7 @@ measurement mode with display (like THAT) ...
 
 TODO
 
-
+---
 
 ## Project Design Concept/Rules
 
@@ -398,6 +172,8 @@ TODO
 - All design files are published on GitHub.
 - All documentation files are published on GitHub-wiki.
 - Additional developers and push-requests are welcome.
+
+---
 
 ## Links
 
