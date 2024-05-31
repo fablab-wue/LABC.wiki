@@ -102,7 +102,7 @@ maybe overshot Duo-LED in each module...
 | [INT](INT) | Integrator
 | [MUL](MUL) | Multiplier
 | [DIV](DIV) | Divider  (Future Option)
-| [CMP](CMP) | Comperator
+| [CMP](CMP) | Comparator
 | [ABS](ABS) | Absolute/Rectifier
 | [BUF](BUF) | Buffer/Inverter
 
@@ -131,14 +131,13 @@ The idea is to have individual/different tiny solutions for each individual coef
 
 #### Simple Potentiometers 
 
-A normal potentiometer with 10kOhm lin. - as is - is used.
+A normal potentiometer (poti) with 10kOhm lin. - as is - is used.
 
 With no buffer the error in middle position is about 0.1% for following 'normal' inputs (x1) and about 1% or following 'scaled' inputs (x10). If a higher precision is needed, a buffer-module can be added to the breadboard.
 
 The advantage is, that the poti can be placed at any position on the breadboard with only an additional cable to GND.
 
 If the poti has a thread, a scale panel can be added to get a rough feeling of the coefficient.
-
 
 #### Simple Resistors
 
@@ -147,6 +146,13 @@ The user can use normal wired resistors (THD) to build any constant divider. The
 #### Precision variable Coefficients (Future Option)
 
 10-turn-potentiometers with 1% scale display...
-measurement mode with display (like THAT) ...
+
+3D-printed housing recommended...
+
+#### Numeric variable Coefficients (Future Option)
+
+Using one or two BCD-switches with scaled resistors an numeric input (0...99) can be build.
+
+Application note follows...
 
 TODO

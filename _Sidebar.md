@@ -8,7 +8,7 @@
 | [INT](INT) | Integrator
 | [MUL](MUL) | Multiplier
 | [DIV](DIV) | Divider
-| [CMP](CMP) | Comperator
+| [CMP](CMP) | Comparator
 | [ABS](ABS) | Absolute/Rectifier
 | [BUF](BUF) | Buffer/Inverter
 

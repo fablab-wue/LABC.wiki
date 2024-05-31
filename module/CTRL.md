@@ -1,6 +1,6 @@
 ### Control Module
 
-![X](../image/designstudy3.jpeg)
+[[/image/designstudy3.jpeg]]
 
 TODO
 
