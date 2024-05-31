@@ -76,6 +76,13 @@ Control signals:
 hybrid
 maybe functions over ADC table DAC
 
+#### Components
+DC/DC-converter (5V -> ±18V)
+Linear regulators (±15)
+TL071
+R 0.1%
+PRi Pico (ADC, DAC, timing-generator, ...)
+
 ### Calculation Modules
 
 ![X](image/designstudy2.jpeg)
@@ -87,6 +94,8 @@ maybe overshot Duo-LED in each module...
 
 > Note: Not all listed modules have to be implemented in 1st version
 
+---
+
 #### Adder/Summer-Module
 
 | Pin | Description |
@@ -96,12 +105,22 @@ maybe overshot Duo-LED in each module...
 | C | Add x1
 | D | Add x10
 | E | Sub x1 (or Add x10 ???)
-| 
+| | |
 | G | GND
 | nc | nc (or SJ)
 | nc
 | nY | Normal Out x1
 | iY | Inverted Out x1
+
+##### Components
+| Component | Description |
+| - | - |
+| TL071 | OpAmp
+| R | 0.1% for adding, feedback
+| C | for power flltering
+| LED | 3mm red for overshot
+
+---
 
 #### Integrator-Module
 
@@ -111,13 +130,24 @@ maybe overshot Duo-LED in each module...
 | B | In x1
 | C | In x10
 | IC | Initial Condition In
-| 
+| | |
 | G | GND
 | SIC | Set Initial Condition
 | nY | Normal Out x1
 | iY | Inverted Out x1
 
 With a jumper/switch the user can select the integrating capacitor.
+
+##### Components
+##### Components
+| Component | Description |
+| - | - |
+| TL071 | OpAmp
+| R | 0.1% for adding, feedback
+| C | for power flltering
+| LED | 3mm red for overshot
+
+---
 
 #### Multiplier-Module
 
@@ -126,7 +156,7 @@ With a jumper/switch the user can select the integrating capacitor.
 | A | In x1
 | B | In x1
 | nc
-| 
+| | |
 | G | GND
 | nY | Normal Out x1
 | iY | Inverted Out x1
@@ -135,6 +165,17 @@ The result is normalized to ±10 volts:
 ```
 Y = (A * B) / 10
 ```
+
+##### Components
+| Component | Description |
+| - | - |
+| AD633 | Multiplier (>10€)
+| TL071 | OpAmp
+| R | 0.1% for feedback
+| C | for power flltering
+| LED | 3mm red for overshot
+
+---
 
 #### Divider-Module ???
 
@@ -145,7 +186,7 @@ Y = (A * B) / 10
 | A | In x1
 | B | In x1
 | nc
-| 
+| | |
 | G | GND
 | nY | Normal Out x1
 | iY | Inverted Out x1
@@ -155,6 +196,18 @@ The result is normalized to ±10 volts:
 Y = (A / B) * 10
 ```
 
+##### Components
+| Component | Description |
+| - | - |
+| Mul-IC | ???
+| TL071 | OpAmp
+| R | 0.1% for adding, feedback
+| C | for power flltering
+| LED | 3mm red for overshot
+
+
+---
+
 #### Comparator/Switch-Module
 
 | Pin | Description |
@@ -163,11 +216,22 @@ Y = (A / B) * 10
 | B | Switched In x1 for C > D (or D > 0 ???)
 | C | Comparator In ??? (or nc ???)
 | D | Comparator In ??? 
-| 
+| | |
 | G | GND
 | nc
 | nY | Normal Out x1
 | iY | Inverted Out x1
+
+##### Components
+| Component | Description |
+| - | - |
+| LM338 | Comperator
+| TL071 | OpAmp
+| R | 0.1% for adding, feedback
+| C | for power flltering
+| LED | 3mm red for overshot
+
+---
 
 #### Buffer/Inverter-Module
 
@@ -175,7 +239,7 @@ Y = (A / B) * 10
 | - | - |
 | A | In x1
 | G | GND
-| 
+| | |
 | nY | Normal Out x1
 | iY | Inverted Out x1
 
@@ -185,7 +249,7 @@ or
 | - | - |
 | A | In x1
 | B | In x1 (or x10 ???)
-| 
+| | |
 | nY | Normal Out x1
 | iY | Inverted Out x1
 
@@ -197,11 +261,21 @@ or
 | A2 | In x1
 | A3 | In x1
 | A4 | In x1
-| 
+| | |
 | nY1 | Normal Out x1
 | nY2 | Normal Out x1
 | nY3 | Normal Out x1
 | nY4 | Normal Out x1
+
+###### Components
+| Component | Description |
+| - | - |
+| TL071 | OpAmp
+| R | 0.1% for adding, feedback
+| C | for power flltering
+| LED | 3mm red for overshot
+
+---
 
 #### Absolute/Rectifier-Module
 
@@ -209,15 +283,27 @@ or
 | - | - |
 | A | In x1
 | G | GND
-| 
+| | |
 | nY | Normal Out x1
 | iY | Inverted Out x1
+
+##### Components
+| Component | Description |
+| - | - |
+| TL071 | OpAmp
+| R | 0.1% for adding, feedback
+| C | for power flltering
+| LED | 3mm red for overshot
+
+---
 
 ### Passive Modules
 
 Passive means not calculating function but helpful to support the program.
 
 #### Overshot-LED
+
+May be part of each active module
 
 | Pin | Description |
 | - | - |
@@ -228,7 +314,7 @@ Passive means not calculating function but helpful to support the program.
 
 Duo-LED with 2 anti-serial Zener-diodes and a resistor to begin lighting at about >(+10) volts and <(-10) volts.
 
-#### Audio Adapter
+#### Audio-Jack Adapter (TRS)
 
 TRS Mic
 TRS Speaker
@@ -236,12 +322,20 @@ with amplifier...
 
 TODO
 
+##### Components
+| Component | Description |
+| - | - |
+| TRS-connector | 
+
+
 #### Oscilloscope Adapter
 
 Cable to BNC
-Maybe with driver for an 50Ohm adaption
+Maybe with driver for 50Ohm adaption
 
 TODO
+
+---
 
 ### Coefficients
 
@@ -273,6 +367,11 @@ Two tiny PCB with 5 / 10 resistors of same value to divide the input in 20% / 10
 | 8 | 80% of A
 | A | In
 
+##### Components
+| Component | Description |
+| - | - |
+| R | 0.1% or r-arrays or selected from same lot
+
 Same error as potis...
 
 With their small footprint the constant coefficient-modules can reduce setup and programming time if a rasterized coefficient is applicable.
@@ -295,6 +394,7 @@ TODO
 - The project is open source under GPL3 license.
 - If possible all development tools should be done in open source
 - PCB layout is designed in KiCad.
+- PCBs should be solderable by hand
 - All design files are published on GitHub.
 - All documentation files are published on GitHub-wiki.
 - Additional developers and push-requests are welcome.
