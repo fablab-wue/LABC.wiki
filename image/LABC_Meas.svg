@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW Home & Student X8 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="328px" height="484px" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 166043 244907"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:black;stroke-width:1195.95}
+    .str2 {stroke:black;stroke-width:455.655}
+    .str1 {stroke:#3374A9;stroke-width:455.655}
+    .str3 {stroke:black;stroke-width:1195.95;stroke-dasharray:5979.727266 1195.945453 1195.945453 1195.945453}
+    .fil1 {fill:none}
+    .fil2 {fill:none;fill-rule:nonzero}
+    .fil4 {fill:black}
+    .fil3 {fill:#3374A9}
+    .fil5 {fill:#999999}
+    .fil0 {fill:#E6E6E6}
+    .fnt0 {font-weight:normal;font-size:12311.1px;font-family:'Arial'}
+    .fnt1 {font-weight:normal;font-size:12656.7px;font-family:'Arial'}
+   ]]>
+  </style>
+ </defs>
+ <g id="Ebene_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <rect class="fil0 str0" x="31019" y="29518" width="89696" height="179392" rx="5979" ry="2847"/>
+  <g id="_9319680">
+   <line class="fil1 str1" x1="129685" y1="208910" x2="166043" y2= "208910" />
+   <line class="fil1 str1" x1="129685" y1="29518" x2="166043" y2= "29518" />
+   <g>
+    <line class="fil2 str1" x1="151093" y1="29518" x2="151093" y2= "208910" />
+    <polygon id="1" class="fil3" points="151093,29526 153849,35038 148337,35038 "/>
+    <polygon id="2" class="fil3" points="151093,208901 153849,203390 148337,203390 "/>
+   </g>
+  </g>
+  <g>
+   <line class="fil1 str1" x1="120715" y1="217879" x2="120715" y2= "244907" />
+   <line class="fil1 str1" x1="31019" y1="217879" x2="31019" y2= "244907" />
+   <g>
+    <line class="fil2 str1" x1="31019" y1="229958" x2="120715" y2= "229958" />
+    <polygon id="1" class="fil3" points="31028,229958 36539,227202 36539,232714 "/>
+    <polygon id="2" class="fil3" points="120707,229958 115195,227202 115195,232714 "/>
+   </g>
+  </g>
+  <path class="fil4" d="M106244 170475c4194,0 7594,3400 7594,7594 0,4194 -3400,7594 -7594,7594 -4194,0 -7594,-3400 -7594,-7594 0,-4194 3400,-7594 7594,-7594zm-3136 12002l0 -8815 6365 0 0 1034 -5195 0 0 2709 4863 0 0 1034 -4863 0 0 3004 5405 0 0 1034 -6575 0z"/>
+  <polygon class="fil4" points="83461,60358 91056,52764 98650,60358 91056,67952 "/>
+  <g>
+   <circle class="fil5" cx="45490" cy="197055" r="5980"/>
+   <circle class="fil5 str2" cx="45490" cy="197055" r="1648"/>
+  </g>
+  <path class="fil4" d="M91056 171970c3368,0 6099,2731 6099,6099 0,3368 -2731,6099 -6099,6099 -3369,0 -6100,-2731 -6100,-6099 0,-3368 2731,-6099 6100,-6099zm0 867c2889,0 5232,2343 5232,5232 0,2890 -2343,5232 -5232,5232 -2890,0 -5233,-2342 -5233,-5232 0,-2889 2343,-5232 5233,-5232z"/>
+  <path class="fil4" d="M45490 170475c4194,0 7594,3400 7594,7594 0,4194 -3400,7594 -7594,7594 -4194,0 -7594,-3400 -7594,-7594 0,-4194 3400,-7594 7594,-7594zm0 867c3715,0 6727,3012 6727,6727 0,3715 -3012,6727 -6727,6727 -3715,0 -6727,-3012 -6727,-6727 0,-3715 3012,-6727 6727,-6727z"/>
+  <path class="fil4" d="M60679 170475c4194,0 7594,3400 7594,7594 0,4194 -3400,7594 -7594,7594 -4194,0 -7595,-3400 -7595,-7594 0,-4194 3401,-7594 7595,-7594zm0 867c3715,0 6727,3012 6727,6727 0,3715 -3012,6727 -6727,6727 -3716,0 -6728,-3012 -6728,-6727 0,-3715 3012,-6727 6728,-6727z"/>
+  <g>
+   <circle class="fil5" cx="60679" cy="197055" r="5980"/>
+   <circle class="fil5 str2" cx="60679" cy="197055" r="1648"/>
+  </g>
+  <g>
+   <circle class="fil5" cx="75867" cy="197055" r="5980"/>
+   <circle class="fil5 str2" cx="75867" cy="197055" r="1648"/>
+  </g>
+  <g>
+   <circle class="fil5" cx="91056" cy="197055" r="5980"/>
+   <circle class="fil5 str2" cx="91056" cy="197055" r="1648"/>
+  </g>
+  <path class="fil4" d="M75867 170475c4194,0 7594,3400 7594,7594 0,4194 -3400,7594 -7594,7594 -4194,0 -7594,-3400 -7594,-7594 0,-4194 3400,-7594 7594,-7594zm0 867c3715,0 6727,3012 6727,6727 0,3715 -3012,6727 -6727,6727 -3715,0 -6727,-3012 -6727,-6727 0,-3715 3012,-6727 6727,-6727z"/>
+  <path class="fil4" d="M91056 170475c4194,0 7594,3400 7594,7594 0,4194 -3400,7594 -7594,7594 -4194,0 -7595,-3400 -7595,-7594 0,-4194 3401,-7594 7595,-7594zm0 867c3715,0 6727,3012 6727,6727 0,3715 -3012,6727 -6727,6727 -3716,0 -6727,-3012 -6727,-6727 0,-3715 3011,-6727 6727,-6727z"/>
+  <path class="fil4" d="M98650 60358l7594 -7594 7594 7594 -7594 7594 -7594 -7594zm1269 0l6325 -6325 6326 6325 -6326 6326 -6325 -6326z"/>
+  <g>
+   <circle class="fil5" cx="45490" cy="41373" r="5980"/>
+   <circle class="fil5 str2" cx="45490" cy="41373" r="1648"/>
+  </g>
+  <g>
+   <circle class="fil5" cx="91056" cy="41373" r="5980"/>
+   <circle class="fil5 str2" cx="91056" cy="41373" r="1648"/>
+  </g>
+  <g>
+   <circle class="fil5" cx="106244" cy="41373" r="5980"/>
+   <circle class="fil5 str2" cx="106244" cy="41373" r="1648"/>
+  </g>
+  <g>
+   <circle class="fil5" cx="37896" cy="140098" r="5980"/>
+   <circle class="fil5 str2" cx="37896" cy="140098" r="1648"/>
+  </g>
+  <g>
+   <circle class="fil5" cx="37896" cy="155286" r="5980"/>
+   <circle class="fil5 str2" cx="37896" cy="155286" r="1648"/>
+  </g>
+  <g>
+   <circle class="fil5" cx="37896" cy="98329" r="5980"/>
+   <circle class="fil5 str2" cx="37896" cy="98329" r="1648"/>
+  </g>
+  <g>
+   <circle class="fil5" cx="37896" cy="83141" r="5980"/>
+   <circle class="fil5 str2" cx="37896" cy="83141" r="1648"/>
+  </g>
+  <text x="41382" y="182476"  class="fil4 fnt0">A</text>
+  <text x="56571" y="182477"  class="fil4 fnt0">B</text>
+  <text x="71419" y="182477"  class="fil4 fnt0">C</text>
+  <text x="86608" y="182477"  class="fil4 fnt0">D</text>
+  <text x="102136" y="65754"  class="fil4 fnt0">Y</text>
+  <text x="86976" y="65754"  class="fil4 fnt0">Y</text>
+  <text x="48294" y="102737"  class="fil4 fnt0">G</text>
+  <text x="45381" y="87548"  class="fil4 fnt0">+V</text>
+  <text x="46927" y="159693"  class="fil4 fnt0">-V</text>
+  <text x="46681" y="144505"  class="fil4 fnt0">SIC</text>
+  <g>
+   <circle class="fil5" cx="106244" cy="197055" r="5980"/>
+   <circle class="fil5 str2" cx="106244" cy="197055" r="1648"/>
+  </g>
+  <text x="40763" y="64765"  class="fil4 fnt0">G</text>
+  <g>
+   <line class="fil1 str1" x1="22947" y1="83141" x2="81" y2= "83141" />
+   <line class="fil1 str1" x1="30541" y1="41373" x2="81" y2= "41373" />
+   <g>
+    <line class="fil2 str1" x1="15031" y1="41373" x2="15031" y2= "83141" />
+    <polygon id="1" class="fil3" points="15031,41381 17787,46892 12275,46892 "/>
+    <polygon id="2" class="fil3" points="15031,83133 17787,77621 12275,77621 "/>
+   </g>
+  </g>
+  <g transform="matrix(6.12323E-17 -1 1 6.12323E-17 -416672 57654.1)">
+   <text x="-16400" y="427842"  class="fil3 fnt1">6,99 </text>
+  </g>
+  <line class="fil1 str3" x1="15113" y1="117315" x2="136621" y2= "117315" />
+  <g>
+   <line class="fil1 str1" x1="22947" y1="83141" x2="0" y2= "83141" />
+   <line class="fil1 str1" x1="15352" y1="117315" x2="0" y2= "117315" />
+   <g>
+    <line class="fil2 str1" x1="14949" y1="117315" x2="14949" y2= "83141" />
+    <polygon id="1" class="fil3" points="14949,117307 12193,111795 17705,111795 "/>
+    <polygon id="2" class="fil3" points="14949,83149 12193,88661 17705,88661 "/>
+   </g>
+  </g>
+  <g transform="matrix(6.12323E-17 -1 1 6.12323E-17 -416754 94714.1)">
+   <text x="-16400" y="427842"  class="fil3 fnt1">5,71 </text>
+  </g>
+  <g>
+   <line class="fil1 str1" x1="45490" y1="26423" x2="45490" y2= "0" />
+   <line class="fil1 str1" x1="37896" y1="68192" x2="37896" y2= "0" />
+   <g>
+    <line class="fil2 str1" x1="37896" y1="14949" x2="45490" y2= "14949" />
+    <polygon id="1" class="fil3" points="37904,14949 43416,12193 43416,17705 "/>
+    <polygon id="2" class="fil3" points="45482,14949 39970,12193 39970,17705 "/>
+   </g>
+  </g>
+  <text x="30351" y="11089"  class="fil3 fnt1">1,27 </text>
+  <g transform="matrix(6.12323E-17 -1 1 6.12323E-17 -280609 118080)">
+   <text x="-16400" y="427842"  class="fil3 fnt1">30,00 </text>
+  </g>
+  <text x="61019" y="226097"  class="fil3 fnt1">15,00 </text>
+  <g>
+   <line class="fil1 str1" x1="30541" y1="197055" x2="81" y2= "197055" />
+   <line class="fil1 str1" x1="15352" y1="117315" x2="81" y2= "117315" />
+   <g>
+    <line class="fil2 str1" x1="15031" y1="117315" x2="15031" y2= "197055" />
+    <polygon id="1" class="fil3" points="15031,117323 17787,122835 12275,122835 "/>
+    <polygon id="2" class="fil3" points="15031,197046 17787,191535 12275,191535 "/>
+   </g>
+  </g>
+  <g transform="matrix(6.12323E-17 -1 1 6.12323E-17 -416672 155652)">
+   <text x="-16400" y="427842"  class="fil3 fnt1">13,33 </text>
+  </g>
+  <g>
+   <line class="fil1 str1" x1="106244" y1="26423" x2="106244" y2= "1412" />
+   <line class="fil1 str1" x1="91056" y1="26423" x2="91056" y2= "1412" />
+   <g>
+    <line class="fil2 str1" x1="91056" y1="16362" x2="106244" y2= "16362" />
+    <polygon id="1" class="fil3" points="91064,16362 96576,13606 96576,19118 "/>
+    <polygon id="2" class="fil3" points="106236,16362 100724,13606 100724,19118 "/>
+   </g>
+  </g>
+  <text x="86821" y="12501"  class="fil3 fnt1">2,54 </text>
+ </g>
+</svg>
