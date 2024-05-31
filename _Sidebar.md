@@ -23,7 +23,7 @@
 
 ---
 
-[Application Notes](/AN/overview)
+[Application Notes](AN_overview)
 
 [Design Rules](rules)
 
