@@ -59,6 +59,12 @@ All active Modules (adder, integrator, ...) provides an 'normal' output and an i
 
 ---
 
+## Display
+
+Best fit for displaying analog results over time or y over x is an analog oscilloscope. Old low end oscilloscopes can be found on eBay and garage sales for a very low price.
+
+Digital oscilloscope are in principle also usable but because of their quantisation (rastering) the result is often inadequate.
+
 ## Modules and Adapters
 
 Each Module is a tiny electronic board (PCB) which has only one purpose (e.g. adder, multiplier, integrator, ...).
