@@ -6,9 +6,9 @@
 
 ## Low-cost - Anolog - Breadboard - Computer (LABC)
 
-Analog computers have a history of over 80 years and are still fascination in this modern times. Starting with 100000 DM in the past, the price drops to under 1000 €. The goal is to offer a starter set about 100 €.
+Analog computers have a history of over 80 years and are still fascination in this modern times. Starting with 100000 DM in the past, the price drops to under 1000 € today. The projects goal is to offer a starter kit about 100 €.
 
-The "Low-cost Anolog Breadboard Computer" - short __LABC__ [ˈlæbˈsi] - is a __open source / open hardware__ project to offer __breadboard__ based development that hobbyists, pupils, FabLabs and hacker-spaces for education and fun.
+The "Low-cost Anolog Breadboard Computer" - short __LABC__ [ˈlæbˈsi] - is a __open source / open hardware__ project to offer __breadboard__ based development to hobbyists, pupils, FabLabs and hacker-spaces for education and fun.
 
 The breadboard is populated with singe purpose (adder, integrator, ...) tiny electronic boards (PCB) - the so called __compute-modules__. Each module is powered via its pin-headers and provides the inputs and outputs to the breadboard. The connection between the modules is done by jumper-wires on the breadboard.
 
